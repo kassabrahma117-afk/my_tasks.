@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Tasks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <button id="theme" class="theme" title="Mode sombre">🌙</button>
+  <h1>My Tasks 💚</h1>
+  <p class="date" id="date"></p>
+
+  <div class="progress"><div id="bar"></div></div>
+  <p class="stats" id="stats"></p>
+
+  <div class="add">
+    <input id="input" type="text" placeholder="Que voulez-vous accomplir aujourd’hui ?" maxlength="120">
+    <button id="addBtn">Ajouter</button>
+  </div>
+  <div class="add opts">
+    <select id="cat">
+      <option value="Études">📚 Études</option>
+      <option value="Travail">💼 Travail</option>
+      <option value="Personnel">🏠 Personnel</option>
+    </select>
+    <input id="due" type="date" title="Échéance">
+  </div>
+
+  <div class="filters">
+    <button class="active" data-f="all">Toutes</button>
+    <button data-f="todo">À faire</button>
+    <button data-f="done">Terminées</button>
+  </div>
+
+  <select id="catFilter" class="catfilter">
+    <option value="all">Toutes les catégories</option>
+    <option value="Études">📚 Études</option>
+    <option value="Travail">💼 Travail</option>
+    <option value="Personnel">🏠 Personnel</option>
+  </select>
+
+  <ul id="list"></ul>
+  <p class="empty" id="empty">Aucune tâche pour le moment, ajoutez la première ✨</p>
+  <button id="clearBtn" class="clear">Supprimer les tâches terminées</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
